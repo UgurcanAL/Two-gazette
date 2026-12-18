@@ -21,6 +21,10 @@ Checks to do before submission:
 
 The main text is 7,824 words without notes (9,855 with notes), up from 6,670. The journal's range for articles is 8,000–12,000; ask the editors whether notes count. If they don't, about 200 more words of substance are needed. The natural place is the selection rule and the chart-reading method once you write them.
 
+## Correction found in verification
+
+The RM-03 changes rest partly on the 2010 wording of arts. 43(3) and 54(1), which Regulation (EU) 2019/1010 amended. Three statements need correcting: the §6.1 inspection sentence, the §6.3 "adopt unchanged" sentence, and the Table 2 transparency cell. See `reviews/v3_re-review.md`, RM-03 and dissent D-1.
+
 ## Changes made
 
 | Item | What changed | Where |

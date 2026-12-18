@@ -1,5 +1,7 @@
 # Mock peer review: "Faithful on Paper, Unobservable in Practice" (v.2)
 
+> **Erratum (added during the v3 verification review).** Required item 3 (RM-03), R2-W1 and DA-2 quote art. 43(3) of the Directive in its 2010 wording ("Member States shall publish the non-technical project summaries"). Regulation (EU) 2019/1010, art. 6, replaced it: from 1 January 2021, Member States "submit for publication … by electronic transfer to the Commission". The same Regulation amended art. 54(1), so that Member States must "submit and publish" five-yearly implementation data, including on inspections (art. 34). Read those items against the amended text; see `reviews/v3_re-review.md`, dissent D-1. Separately, "accredited body" for the Spanish *órgano habilitado* should read "authorised body".
+
 Target journal: *dA. Derecho Animal (Forum of Animal Law Studies)*, confirmed by the author on December 18, 2026.
 Manuscript reviewed: `versions/v2/manuscript.txt`, with the tables, abstracts and bibliography taken from `versions/v2/build.cjs` and `versions/v2/titlepage.json`.
 
