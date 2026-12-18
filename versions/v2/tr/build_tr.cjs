@@ -171,4 +171,4 @@ const section = (kids) => ({
 const styles = { default: { document: { run: { font: FONT, size: BODY } } } };
 
 const manuscript = new Document({ creator: 'Anonymous', lastModifiedBy: 'Anonymous', title: 'Kâğıt Üzerinde Sadık, Uygulamada Gözlemlenemez', styles, footnotes, sections: [section(children)] });
-Packer.toBuffer(manuscript).then((buf) => fs.writeFileSync(path.join(dir, 'Iki-Gazete-makale-TURKCE.docx'), buf));
+Packer.toBuffer(manuscript).then((buf) => fs.writeFileSync(path.join(dir, 'Iki_Gazete_v2_TR.docx'), buf));

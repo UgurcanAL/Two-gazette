@@ -2,23 +2,28 @@
 
 Uğurcan Al's research on how Türkiye's law on laboratory animals compares with EU Directive 2010/63/EU, plus related academic work.
 
-## Contents
+## Versions of the paper
+
+| Version | Folder | What it is |
+|---|---|---|
+| **v.1** | `versions/v1/` | The "Two Gazettes" paper checked against the primary legal texts: web page (`Two_Gazettes_v1.html`), English PDF and Turkish PDF (`Iki_Gazete_v1_TR.pdf`). |
+| **v.2** | `versions/v2/` | The journal version for *dA. Derecho Animal* (Chicago footnotes): anonymous manuscript (`Two_Gazettes_v2_manuscript-for-review.docx`) and title page with author details (`Two_Gazettes_v2_title-page.docx`). Turkish translation in `versions/v2/tr/`. |
+| **final** | `versions/final/` | `Two_Gazettes_final.docx`, the version supplied by the author in December 2026. |
+
+## Other work
 
 | Folder | What it is |
 |---|---|
-| `docs/two-gazettes/` | The original "Two Gazettes" paper: web page (`two-gazettes.html`), English PDF and Turkish PDF (`iki-gazete.pdf`). |
-| `docs/two-gazettes/derecho-animal/` | The journal version for *dA. Derecho Animal*. Upload `1-UPLOAD-manuscript-for-review.docx` (anonymous article) and `2-UPLOAD-title-page-portadilla.docx` (title page with author details). |
-| `docs/two-gazettes/derecho-animal/tr/` | Turkish translation of the journal version (Word and PDF). |
 | `docs/cop31/` | Application text for DEÜ's COP31 "Yeşil Nesil Öncüleri" ideathon. |
 | `reports/`, `research_notes/` | Research on journals that publish free of charge. |
 
-## Rebuilding the Word files
+## Rebuilding the v.2 Word files
 
-The `.docx` files are generated from the `.txt` and `.json` sources by the `build*.cjs` scripts (Node.js with the `docx` package):
+The v.2 `.docx` files are generated from the `.txt` and `.json` sources by the `build*.cjs` scripts (Node.js with the `docx` package):
 
 ```bash
 npm install docx
-node docs/two-gazettes/derecho-animal/build.cjs
-node docs/two-gazettes/derecho-animal/tr/build_tr.cjs
+node versions/v2/build.cjs
+node versions/v2/tr/build_tr.cjs
 node docs/cop31/build.cjs
 ```

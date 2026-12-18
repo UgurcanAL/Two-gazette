@@ -170,7 +170,7 @@ const section = (kids) => ({
 const styles = { default: { document: { run: { font: FONT, size: BODY } } } };
 
 const manuscript = new Document({ creator: 'Anonymous', lastModifiedBy: 'Anonymous', title: 'Faithful on Paper, Unobservable in Practice', styles, footnotes, sections: [section(children)] });
-Packer.toBuffer(manuscript).then((buf) => fs.writeFileSync(path.join(dir, '1-UPLOAD-manuscript-for-review.docx'), buf));
+Packer.toBuffer(manuscript).then((buf) => fs.writeFileSync(path.join(dir, 'Two_Gazettes_v2_manuscript-for-review.docx'), buf));
 
 // ---------- title page (portadilla) ----------
 const tp = JSON.parse(fs.readFileSync(path.join(dir, 'titlepage.json'), 'utf8'));
@@ -189,4 +189,4 @@ const tpKids = [
   label('Keywords:', tp.keywords_en),
 ];
 const titlePage = new Document({ creator: 'Anonymous', lastModifiedBy: 'Anonymous', styles, sections: [section(tpKids)] });
-Packer.toBuffer(titlePage).then((buf) => fs.writeFileSync(path.join(dir, '2-UPLOAD-title-page-portadilla.docx'), buf));
+Packer.toBuffer(titlePage).then((buf) => fs.writeFileSync(path.join(dir, 'Two_Gazettes_v2_title-page.docx'), buf));
