@@ -25,3 +25,7 @@ npm install docx
 node versions/v2/build.cjs
 node docs/cop31/build.cjs
 ```
+
+## Academic research skills
+
+`.claude/` holds a copy of [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) v3.24.5 (CC-BY-NC-4.0, non-commercial use), installed as project skills because `/plugin` is not available in cloud sessions. Claude Code loads them automatically in sessions that include this repository: the skills `deep-research`, `academic-paper`, `academic-paper-reviewer`, `academic-pipeline` and `sr-screener`, and the `/ars-*` commands. See `.claude/skills/ARS_VENDORED.md`.
