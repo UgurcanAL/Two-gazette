@@ -9,6 +9,7 @@ Uğurcan Al's research on how Türkiye's law on laboratory animals compares with
 | **v.1** | `versions/v1/` | The "Two Gazettes" paper checked against the primary legal texts: web page (`Two_Gazettes_v1.html`), English PDF and Turkish PDF (`Iki_Gazete_v1_TR.pdf`). |
 | **v.2** | `versions/v2/` | The journal version for *dA. Derecho Animal* (Chicago footnotes): anonymous manuscript (`Two_Gazettes_v2_manuscript-for-review.docx`) and title page with author details (`Two_Gazettes_v2_title-page.docx`). |
 | **v.3** | `versions/v3/` | Revision of v.2 responding to the mock review (`reviews/v2_mock-review.md`). Built the same way as v.2. Four `[[AUTHOR: …]]` markers still need text; see `versions/v3/CHANGES.md`. |
+| **v.4** | `versions/v4/` | Revision of v.3 responding to the re-review (`reviews/v3_re-review.md`), with the new §2 from the rapid literature review (`literature/v3_rapid-lit-review.md`) and the author's institution blinded. Two `[[AUTHOR: …]]` markers remain (2026 fine amounts; how the chart figures were read); see `versions/v4/CHANGES.md`. |
 
 ## Other work
 
@@ -25,6 +26,7 @@ The v.2 `.docx` files are generated from the `.txt` and `.json` sources by the `
 npm install docx
 node versions/v2/build.cjs
 node versions/v3/build.cjs
+node versions/v4/build.cjs
 node docs/cop31/build.cjs
 ```
 
