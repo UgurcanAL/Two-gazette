@@ -8,7 +8,6 @@ Uğurcan Al's research on how Türkiye's law on laboratory animals compares with
 |---|---|---|
 | **v.1** | `versions/v1/` | The "Two Gazettes" paper checked against the primary legal texts: web page (`Two_Gazettes_v1.html`), English PDF and Turkish PDF (`Iki_Gazete_v1_TR.pdf`). |
 | **v.2** | `versions/v2/` | The journal version for *dA. Derecho Animal* (Chicago footnotes): anonymous manuscript (`Two_Gazettes_v2_manuscript-for-review.docx`) and title page with author details (`Two_Gazettes_v2_title-page.docx`). Turkish translation in `versions/v2/tr/`. |
-| **final** | `versions/final/` | `Two_Gazettes_final.docx`, the version supplied by the author in December 2026. |
 
 ## Other work
 
