@@ -19,8 +19,8 @@ The panel finds this a careful, well-documented paper that suits *dA. Derecho An
 
 The decision is "major" rather than "minor" for two reasons, and neither requires new research.
 
-- **The central claim needs to be stated more precisely.** The paper says that application "cannot be verified from public sources", yet it cites two published studies that did observe committee practice. Those studies found problems ("inconsistent evaluations of similar proposals, uneven composition and expertise, and an inadequate grasp of the legislation"). Four of the five seats raised this from different angles. The claim that will hold is narrower: the official regulatory record does not make application observable. The paper also needs to explain how its finding that the law is "largely adequate" fits with the practice evidence it cites.
-- **The list of six divergences needs a stated rule for what counts.** Some divergences depend on EU membership, which Türkiye cannot reproduce: notifying the Commission, the EU database of summaries, and Commission controls. One divergence identified in §3.3, rulebook drift, does not appear among the six in Table 1.
+- **The central claim needs to be stated in the narrower form the paper already uses later.** §1 says that application "cannot be verified from public sources", yet §8 cites two published studies that did observe committee practice and found problems ("inconsistent evaluations of similar proposals, uneven composition and expertise, and an inadequate grasp of the legislation"). The paper partly anticipates this: §7 locates assurance outside "the public regulatory record", and §8 says "The decisive gap lies in practice, and research on it has only begun". That narrower claim, that the state's own record makes application unobservable, is the one that holds, but the title, §1 and the first half of §7 still state the broad version. The paper also needs to explain how its finding that the law is "largely adequate" fits with the practice evidence it cites.
+- **The list of six divergences needs a stated rule for what counts.** One divergence identified in §3.3, rulebook drift, does not appear among the six in Table 1. The paper also needs to separate obligations that only an EU member can meet (notifying the Commission, Commission controls, the EU-level database) from those it could meet on its own (national publication of project summaries and of annual statistics). Making that separation strengthens, rather than weakens, the transparency divergence.
 
 There is also a practical point. The main text is about 6,670 words. The journal's guidelines ask for 8,000–12,000 words for articles, and it is unclear whether footnotes count. The additions requested below would bring the main text into that range.
 
@@ -34,26 +34,28 @@ There is also a practical point. The main text is about 6,670 words. The journal
 
 ## Required changes
 
-1. **Restate the central claim** (title, §1 last paragraph, §7, §8). Say clearly that what is unobservable is the official regulatory record: inspection counts, project summaries and current statistics. Research such as the fictitious-proposal study can observe practice, and what it found was problems. Then explain how "The law is largely adequate" fits with that evidence. One option is to say that the texts are adequate, while the only direct evidence on practice points to shortfalls that the state's own reporting could neither confirm nor rule out. You might also consider whether the subtitle needs adjusting.
-2. **Give the six divergences a stated rule for what counts** (§3.3, §4, §6.1, §7, Table 1). Say what counts as a divergence. Explain why rulebook drift, introduced in §3.3 as "the second divergence", is not among the six in Table 1. Explain why the aquatic row combines inspection frequency with committee independence, when independence already has its own row.
-3. **Separate obligations that depend on membership from those Türkiye can transpose** (§4, §6.1, §6.3, §7). Notifying the Commission, the EU database of summaries, Commission controls and reporting under art. 54 are not available to a non-member. For each, name the equivalent a non-member could adopt, such as notification to the Ministry or a national database of summaries, and judge Türkiye against that equivalent. The paper already does this for severe pain, where it notes that the Turkish texts lack "any notification to a national authority". Do the same throughout, so that no divergence comes from non-membership alone.
-4. **Give the independence analysis a comparison with Member States** (§3.3). Article 59(1) allows bodies other than public authorities to perform tasks if they are free of conflicts of interest. Show how at least one Member State handles the split between evaluation and authorisation. Spain is the obvious choice for this journal: under Real Decreto 53/2013, accredited bodies (*órganos habilitados*) evaluate projects and the competent authority of the autonomous community authorises them. Placing the Turkish design against that model would make the independence divergence much easier to judge. (The reviewer suggested this reference; please check the provisions yourself.)
+1. **Restate the central claim** (title, §1 last paragraph, §7, §8). Bring forward the narrower version the paper already reaches in §7 ("rather than from the public regulatory record") and §8: what is unobservable is the official regulatory record (inspection counts, project summaries and current statistics). Research such as the fictitious-proposal study can observe practice, and what it found was problems. Then explain how "The law is largely adequate" fits with that evidence. One option is to say that the texts are adequate, while the only direct evidence on practice points to shortfalls that the state's own reporting could neither confirm nor rule out. You might also consider whether the subtitle needs adjusting.
+2. **Give the six divergences a stated rule for what counts** (§3.3, §4, §6.1, §7, Table 1). Say what counts as a divergence. Explain why rulebook drift, introduced in §3.3 as "The second divergence", is not among the six in Table 1. Explain why the aquatic row combines inspection frequency with committee independence, when independence already has its own row.
+3. **Separate obligations that depend on membership from those Türkiye can transpose** (§4, §6.1, §6.3, §7, Table 1). Some benchmarks exist only inside the Union: notifying the Commission and the other Member States of a severe-pain exception (art. 55(4)), Commission controls of national inspections (art. 35), reporting to the Commission (art. 54(1)), and the EU-level database introduced by Regulation 2019/1010. Others are duties the Directive places on each Member State and that a non-member can copy word for word: publishing non-technical summaries (art. 43(3): "Member States shall publish the non-technical project summaries of authorised projects") and publishing annual statistics (art. 54(2): Member States "shall collect and make publicly available, on an annual basis, statistical information"). Say which kind each divergence rests on. For the first kind, judge Türkiye against a national equivalent, as the paper already does for severe pain when it notes that the Turkish texts lack "any notification to a national authority". For the second kind, the divergence is a plain omission, which strengthens the transparency finding: Türkiye did not need to be a member to transpose arts. 43(3) and 54(2).
+4. **Give the independence analysis a comparison with Member States** (§3.3). Article 59(1) allows bodies other than public authorities to perform tasks if they are free of conflicts of interest. Show how at least one Member State handles the split between evaluation and authorisation. Spain is the obvious choice for this journal. Under Real Decreto 53/2013, the applicant sends the project for evaluation to an accredited body (*órgano habilitado*) of its own choice (art. 33.1). That body must be free of any conflict of interest (art. 43.1.b), and the competent authority supervises it every year (art. 43.2.c). The competent authority then decides on authorisation, with the institutional ethics committee's report part of the file (art. 33.1). Note also that art. 59(1) of the Directive says bodies designated under it "shall be considered competent authorities". That supports your point that a Turkish committee which authorises must itself meet the no-conflict test. Placing the Turkish design against the Spanish one would make the independence divergence much easier to judge.
 5. **Anchor "observability" in existing scholarship** (§7). Studies of EU compliance already distinguish correct transposition from weak application and enforcement. Falkner and colleagues' "world of dead letters" is the best-known example (G. Falkner et al., *Complying with Europe*, Cambridge University Press, 2005; G. Falkner and O. Treib, *Journal of Common Market Studies*, 2008). Accountability research separates having information from being answerable (M. Bovens, *European Law Journal*, 2007). Either cite this work and say what your concept adds, for example that observability is something the law itself creates through duties to publish, or narrow the claim. As written, "Observability, in this sense, is itself a legal attribute of a regulatory regime" reads as a new concept without a lineage.
 6. **Explain how the sources were chosen and handled** (§1 method paragraph, §3.3, Table 2). Say why these four rulebooks and the İBG guideline were chosen; three of the five documents come from İzmir. Deposit dated copies of the web sources (rulebooks and HADMEK pages), because they can change. For Table 2, the caption says the figures were "read from the reports' charts": state how this was done and the likely margin of error.
 7. **Bring the article within the journal's length range** (whole manuscript). The main text is about 6,670 words, against the 8,000–12,000 the guidelines set for articles. Ask the editors whether notes count. Changes 3–5 will add substance in any case, so do not add filler.
-8. **Bring the sanctions argument up to date and give it a benchmark** (§6.2 and its footnote). The paper says the base fines are small but also that "the current amounts were not verified for this study". Either give the revalued amounts for 2026 or soften "small". The claim that the schedules "scale along the wrong axis for deterrence" needs a benchmark: art. 60 does not require penalties to scale with the offender's resources, and many Member States also use fixed maxima. Say which comparison makes the Turkish design weaker.
+8. **Bring the sanctions argument up to date and give it a benchmark** (§6.2 and its footnote). The paper says the base fines are small but also that "the current amounts were not verified for this study". Either give the revalued amounts for 2026 or soften "small". The claim that the schedules "scale along the wrong axis for deterrence" needs a benchmark: art. 60 requires penalties that are "effective, proportionate and dissuasive", not penalties that scale with the offender's resources. Name the standard you are applying, for example a Member State's penalty rules or the enforcement literature, and show that the Turkish design falls short of it.
 9. **Say who bears the costs of the divergences** (§1 second paragraph, §7, §8). The reasons the question matters are built on sponsors, accreditors and accession policy. For an animal-law journal, the paper should also say what the divergences mean for the animals: in-house authorisation, local decisions on severe pain, and weaker aquatic rules. It should also say what they mean for the public and for the non-governmental organisation members whom the regulations place on committees but who have no access to project summaries.
 
 ## Suggested changes
 
 1. §4: The claim that putting replacement in a Turkish statute is "in one respect stronger than the Directive's own architecture" compares levels of law across two different legal orders. Art. 13 TFEU is primary Union law, and several Member States put the 3Rs in statutes. Consider rephrasing.
 2. §3.2: In the sentence about national guidance on harm-benefit analysis, Switzerland and the United Kingdom are not Member States, so "transposing laws of several Member States" does not cover them. Rephrase.
-3. §6.3: Check the statement that "around 8 million animals falling under the Directive, alongside the roughly 10 million counted each year, were not included in the headline count" against p. 167 of Busquet (2020). The panel could not confirm these figures.
+3. §1, first paragraph: two claims carry the opening argument but have no footnote: that accession negotiations have been "effectively stalled since 2018", and that alignment has been "sustained less by accession leverage than by the expectations of international research sponsors, accreditation bodies and regulators". The first needs a source, such as a Commission enlargement report or a Council conclusion. The second is causal: cite evidence, or present it as the paper's working premise.
 4. §6.1: The text gives 33 central-committee inspections "between 2008 and 2015", but the footnote cites the 2010–2014 report. Check that the source covers the stated period.
-5. §6.3: Fish account for about 85% of the increase from 2014 to 2016 (calculated from Table 2). "Almost entirely fish" overstates this slightly; "mostly fish" would be accurate.
+5. §6.3: Fish account for about 85% of the increase from 2014 to 2016 (calculated from Table 2). The phrase "almost entirely fish" overstates this slightly; "mostly fish" would be accurate.
 6. Abbreviations: FELASA is spelled out twice (§1 and §5), and TÜBİTAK is never spelled out (§3.2).
 7. Anonymity: the DEÜ rulebook gets the most detailed treatment, and §1 mentions a 2013 DEÜ–Utrecht course. Together these could point a reviewer to your affiliation. The journal does not prohibit this, but consider it.
 8. Abstract: it does not mention the method. If the 300-character limit allows, "provision-level comparison" would tell readers how the paper works.
+9. Tables: Table 2 appears in §6.3, before Table 1 in §7, and the text never refers to Table 2 by number. Renumber the tables in order of appearance and add an in-text reference to the statistics table.
+10. §5: "Experience can thus stand in for training, which Article 23 does not allow" needs qualifying. Art. 23(2) applies to four functions: carrying out procedures, designing procedures and projects, caring for animals, and killing them. A facility manager who performs none of these is outside it. Art. 23(3) also leaves Member States to set the requirements for "obtaining, maintaining and demonstrating requisite competence". The point holds for managers and staff who do perform those functions. For aquatic researchers holding a doctorate, note that a doctorate partly meets the designer requirement of "instruction in a scientific discipline relevant to the work", but not the species-specific knowledge it also requires.
 
 ## Questions for the author
 
@@ -78,10 +80,11 @@ An editorial synthesis followed. The journal-fit seat read the journal's author 
 ### Limits
 
 - **The seats are not independent.** One model in one session wrote all five reports in turn, and each later seat could see the earlier ones. Agreement between seats is therefore weaker evidence than agreement between real referees.
-- **Parts of the skill's procedure were not run**: the sprint-contract checker, the panel-provenance artifact, the suggested-reference check, the reviewer claim check, and the author-letter check. Only the acronym check ran.
-- **Some sources could not be checked against originals.** The reviewers checked Directive provisions from knowledge, not against the Official Journal text. Sources dated 2025–2026 (for example *Accountability in Research* 33, no. 2, Law No. 7584, and the HADMEK pages accessed in 2026) are beyond what the panel could verify. Their correctness was neither confirmed nor questioned.
+- **Parts of the skill's procedure were not run**: the sprint-contract checker, the panel-provenance artifact, the suggested-reference check, the reviewer claim check, and the author-letter check. The acronym check ran. In their place, every quotation from the manuscript was matched by script against the source text, and the review's own claims about the law were checked against the original texts as listed below.
+- **What was checked against originals.** Every Directive article the review relies on (arts. 1, 3, 6, 15, 23, 25–27, 34–45, 54, 55, 59, 60) was checked against the consolidated text from EUR-Lex. RD 53/2013 arts. 33, 34 and 43 were checked against the BOE text. The manuscript's Busquet figures were checked against the article's abstract and are correct. The titles of Falkner and Treib (2008) and Bovens (2007) were confirmed by search.
+- **What was not checked.** The Turkish instruments, the HADMEK reports and the rulebooks were not checked against their originals. Sources dated 2025–2026 (for example *Accountability in Research* 33, no. 2, Law No. 7584, and the HADMEK pages accessed in 2026) could not be checked either; the review neither confirms nor questions them.
 - **The Word files were not read**, only the source files they are built from.
-- **The suggested references** (Real Decreto 53/2013; Falkner et al. 2005; Falkner and Treib 2008; Bovens 2007) are given from the reviewers' knowledge. Check each one before citing it.
+- **The suggested references.** RD 53/2013 was checked against the BOE. The titles of Falkner and Treib (2008) and Bovens (2007) were confirmed by search; their volume and page details, Falkner et al. (2005), and the items in Reviewer 2's "Missing literature" list (the Commission's 2017 review report, Implementing Decision (EU) 2020/569 and the ALURES database) are from the reviewers' knowledge and were not checked. Check them before citing.
 
 ### Reviewer summaries
 
@@ -112,7 +115,7 @@ An editorial synthesis followed. The journal-fit seat read the journal's author 
 | Required 7 | RM-07 |
 | Required 8 | RM-08 |
 | Required 9 | RM-09 |
-| Suggested 1–8 | RS-01 to RS-08 |
+| Suggested 1–10 | RS-01 to RS-10 |
 
 ---
 
@@ -132,14 +135,7 @@ Three of the five seats recommend a major revision. The two that recommend a min
 
 ### Consensus issues
 
-| Issue | Raised by | Roadmap |
-|---|---|---|
-| The "unobservable" claim sits uneasily with the cited studies of practice; "largely adequate" needs reconciling with them | DA, R1, R3, EIC | RM-01 |
-| How divergences are counted and what qualifies as one | R1, DA | RM-02 |
-| Divergences that depend on membership | R2, DA | RM-03 |
-| No comparison with Member States for independence | R2, EIC | RM-04 |
-| "Observability" needs a lineage | R3, EIC | RM-05 |
-| Costs to animals and the public not addressed | R3, DA | RM-09 |
+Items RM-01, RM-03, RM-04, RM-05 and RM-09 were each raised by two or more seats; the roadmap's "Source seats" column shows which. Because the seats were not independent (see Panel provenance), this agreement shows only that the issues are visible from several angles. It is not independent confirmation.
 
 ### Disagreements and how they were resolved
 
@@ -165,12 +161,14 @@ None. The DA filed no CRITICAL issue. Its two strongest points (DA-1 and DA-2) w
 | RM-09 | Costs to animals and the public | §1, §7, §8 | R3-W3, DA-4 | Required |
 | RS-01 | Levels-of-law comparison | §4 | R2-W3 | Suggested |
 | RS-02 | Switzerland and UK are not Member States | §3.2 | R2-m1 | Suggested |
-| RS-03 | Check the Busquet figures | §6.3 | R1-m2 | Suggested |
+| RS-03 | Sources for the opening claims in §1 | §1 | DA-6 | Suggested |
 | RS-04 | Inspection period against the cited report | §6.1 | R1-m1 | Suggested |
-| RS-05 | "Almost entirely fish" | §6.3 | R1-m3 | Suggested |
+| RS-05 | Overstated share of fish in the 2015–2016 peak | §6.3 | R1-m3 | Suggested |
 | RS-06 | FELASA defined twice; TÜBİTAK not spelled out | §1, §3.2, §5 | EIC-m2 | Suggested |
 | RS-07 | Cues that could identify the author | §1, §3.3 | EIC-m1 | Suggested |
 | RS-08 | Mention the method in the abstract | Abstract | EIC-m3 | Suggested |
+| RS-09 | Table order and in-text reference to the statistics table | §6.3, §7 | EIC-m4 | Suggested |
+| RS-10 | Scope of art. 23 for managers; the doctorate exemption | §5 | R2-m2 | Suggested |
 
 The roadmap is in source order and does not rank items. The author decides how to triage them.
 
@@ -232,6 +230,7 @@ Not checked:
 - **EIC-m1.** Cues that could identify the author (DEÜ material, the 2013 DEÜ course).
 - **EIC-m2.** FELASA is defined twice; TÜBİTAK is not spelled out.
 - **EIC-m3.** The abstract does not state the method.
+- **EIC-m4.** Table 2 appears before Table 1, and the text never refers to it by number.
 
 ## Peer Reviewer 1 (Methodology): comparative law and transposition studies
 
@@ -252,14 +251,13 @@ Not checked:
 
 **Minor points.**
 - **R1-m1.** "33 central-committee inspections between 2008 and 2015" is cited to the 2010–2014 report. Check the period.
-- **R1-m2.** Check the Busquet figures in §6.3 against the source.
-- **R1-m3.** "Almost entirely fish": by Table 2, fish account for about 85% of the increase from 2014 to 2016.
+- **R1-m3.** §6.3 calls the peak "almost entirely fish", but by Table 2 fish account for about 85% of the increase from 2014 to 2016.
 
 ## Peer Reviewer 2 (Domain): EU law on animals used in research
 
 **Recommendation:** Major revision
 
-**Summary.** The paper reads the Directive's provisions correctly where I checked them: scope and exclusions in art. 1(5), the needle-prick threshold in art. 3(1), the two-track treatment of killing for tissue, the safeguard clause in art. 55(3), and delegation under art. 59(1). The Turkish analysis is precise. My concerns are the standard of comparison and what is missing from it.
+**Summary.** Checked against the consolidated text, the paper reads the Directive's provisions correctly on scope and exclusions (art. 1(5)), the needle-prick threshold and the exclusion of killing for tissue (art. 3(1)), the severe-pain prohibition and its safeguard clause (arts. 15(2), 55(3)–(4)), delegation (art. 59(1)), inspection (art. 34) and project evaluation (arts. 36–41). The one overstatement I found concerns art. 23 (R2-m2). The Turkish analysis is precise. My concerns are the standard of comparison and what is missing from it.
 
 **Strengths.**
 - §2.1 handles scope and the two-track structure for killing better than much of the literature.
@@ -267,19 +265,20 @@ Not checked:
 - Hajosi and Grimm (2024) is used well to show that close wording is not universal among Member States.
 
 **Weaknesses.**
-- **R2-W1 (Major): obligations that depend on membership.** Several benchmarks exist only inside the Union: notifying the Commission (art. 55), the EU database of summaries (Regulation 2019/1010), Commission controls (art. 35), and implementation reporting (art. 54). Türkiye cannot comply with these as written. The paper should judge it against the equivalent a non-member could adopt. It does this once, for severe pain, where it notes the absence of "any notification to a national authority", but not consistently in §6.1, §6.3 or Table 1. *Location: §4, §6, §7, Table 1.*
-- **R2-W2 (Major): independence without a Member State comparison.** Art. 59(1) allows non-public bodies to carry out tasks if they are free of conflicts of interest. Member States divide evaluation and authorisation in different ways. Spain's Real Decreto 53/2013, for instance, gives evaluation to accredited bodies and authorisation to the competent authority of each autonomous community. Without such a comparison, the reader cannot tell whether the Turkish model is an outlier or one variant within EU practice. This matters for the "largely adequate" conclusion. *Location: §3.3.*
+- **R2-W1 (Major): obligations that depend on membership.** Some benchmarks exist only inside the Union: notifying the Commission (art. 55(4)), Commission controls (art. 35), reporting to the Commission (art. 54(1)), and the EU-level database (Regulation 2019/1010). The paper should judge Türkiye against a national equivalent for these. It does so for severe pain, where it notes the absence of "any notification to a national authority", but not consistently in §6.1, §6.3 or Table 1. Conversely, arts. 43(3) and 54(2) place the duty to publish project summaries and annual statistics on each Member State. A non-member can transpose these without change, so the paper can present their absence as a plain omission, which is a stronger finding than it currently makes. *Location: §4, §6, §7, Table 1.*
+- **R2-W2 (Major): independence without a Member State comparison.** Art. 59(1) allows non-public bodies to carry out tasks if they are free of conflicts of interest, and treats them as competent authorities. Member States divide evaluation and authorisation in different ways. Spain's Real Decreto 53/2013, for instance, has the project evaluated by an accredited body the applicant chooses, which must be free of conflicts of interest and is supervised every year, while the competent authority authorises (arts. 33, 34, 43). Without such a comparison, the reader cannot tell whether the Turkish model is an outlier or one variant within EU practice. This matters for the "largely adequate" conclusion. *Location: §3.3.*
 - **R2-W3 (Minor): levels of law.** In §4, the claim that a Turkish statute is "stronger than the Directive's own architecture, in which the principle sits in secondary Union law" compares hierarchies across legal orders. Art. 13 TFEU is primary law, and Member States often put the 3Rs in statutes.
-- **R2-W4 (Minor): sanctions benchmark.** Art. 60 sets a qualitative standard and does not require penalties to scale with resources. Compare with the approach of at least one Member State before calling the Turkish schedule weaker. *Location: §6.2.*
+- **R2-W4 (Minor): sanctions benchmark.** Art. 60 sets a qualitative standard ("effective, proportionate and dissuasive") and does not require penalties to scale with resources. Name the benchmark before calling the Turkish schedule weaker. *Location: §6.2.*
 
 **Missing literature (suggested; verify before citing).**
 - The Commission's review report on the Directive (2017) and its implementation reports under art. 54.
 - Commission Implementing Decision (EU) 2020/569 on the reporting format.
 - The ALURES public database of non-technical summaries.
-- Spain's Real Decreto 53/2013 as a comparator.
+- Spain's Real Decreto 53/2013 as a comparator (checked: arts. 33, 34, 43).
 
 **Minor point.**
 - **R2-m1.** §3.2: Switzerland and the UK are listed in a sentence framed around Member States.
+- **R2-m2.** §5: Art. 23(2) covers four functions, not posts, and art. 23(3) lets Member States define how competence is demonstrated. A manager who does not perform those functions is outside art. 23, so "which Article 23 does not allow" is too strong for managers as such. The doctorate exemption for aquatic researchers partly meets the designer requirement in art. 23(2), second subparagraph ("instruction in a scientific discipline relevant to the work being undertaken"), but not its requirement of species-specific knowledge.
 
 ## Peer Reviewer 3 (Cross-disciplinary): regulatory governance and research ethics
 
@@ -305,11 +304,11 @@ Not checked:
 
 The paper concludes that Turkish law is "faithful on paper" and "largely adequate", and that the real problem is that practice cannot be observed. Its own evidence cuts against both halves.
 
-First, practice has been observed. The fictitious-proposal study, which sent five proposals to 37 committees, is direct evidence of application, and it found "inconsistent evaluations of similar proposals, uneven composition and expertise, and an inadequate grasp of the legislation". The rulebook study of 29 universities found divergences. The paper's own reading found a rulebook with a simple-majority quorum and no benefit-versus-suffering test. So the honest summary is not that application cannot be verified. It is that the little evidence there is points to deficient application, and the state publishes nothing that could confirm or refute it.
+First, practice has been observed. (The paper half-concedes this in §7 and §8, but the title, abstract and §1 state the broad claim.) The fictitious-proposal study, which sent five proposals to 37 committees, is direct evidence of application, and it found "inconsistent evaluations of similar proposals, uneven composition and expertise, and an inadequate grasp of the legislation". The rulebook study of 29 universities found divergences. The paper's own reading found a rulebook with a simple-majority quorum and no benefit-versus-suffering test. So the honest summary is not that application cannot be verified. It is that the little evidence there is points to deficient application, and the state publishes nothing that could confirm or refute it.
 
 Second, "largely adequate" understates the first divergence. Project authorisation is the Directive's central control, and the paper finds that in Türkiye it is exercised by the institution that wants the project, with two members out of five not tied to it. A system in which the gatekeeper is structurally inside the institution it controls is not adequate apart from a narrow divergence. The divergence sits at the centre of the system.
 
-Third, some divergences, and some of the "observability gap", come from comparing a non-member with obligations that exist only inside the Union. Commission controls and the EU database are not features that Turkish law could have "reproduced".
+Third, part of the "observability gap" comes from comparing a non-member with obligations that exist only inside the Union: Commission controls (art. 35) and reporting to the Commission (art. 54(1)) are not features that Turkish law could have "reproduced". The paper should sort these out from the national publication duties in arts. 43(3) and 54(2), which it could.
 
 Taken together: the texts match in wording, the core gatekeeping design diverges, and the available evidence on practice is negative. That is a stronger, and less reassuring, paper than the one submitted.
 
@@ -318,10 +317,11 @@ Taken together: the texts match in wording, the core gatekeeping design diverges
 | ID | Severity | Dimension | Issue | Evidence anchor |
 |---|---|---|---|---|
 | DA-1 | MAJOR | Core claim | "Unobservable" is contradicted by practice studies the paper itself cites, and "largely adequate" is not reconciled with their negative findings | §1, last paragraph; §7 ("The law is largely adequate; its application cannot be checked from outside."); §8, second paragraph |
-| DA-2 | MAJOR | Comparison standard | Divergences 2 and 4, and the observability argument, partly measure Türkiye against obligations that depend on membership | §4; §6.1, last sentences; §6.3; Table 1 |
+| DA-2 | MAJOR | Comparison standard | Divergence 2 and the observability argument partly measure Türkiye against obligations that depend on membership (arts. 35, 54(1), 55(4)) without separating them from national publication duties it could have transposed (arts. 43(3), 54(2)) | §4; §6.1, last sentences; §6.3; Table 1 |
 | DA-3 | MAJOR | Internal consistency | The count of "six" is not stable: rulebook drift is called a divergence in §3.3 but dropped from the six; the aquatic row duplicates independence | §3.3; §7; Table 1 |
 | DA-4 | MAJOR | Unsupported premise (stakeholders) | The paper assumes the relevant beneficiaries of compliance are sponsors, regulators and accession screening. The animals and the public, who bear the costs of in-house authorisation and severe-pain exceptions, are not analysed | §1, second paragraph; §7; §8 |
 | DA-5 | MINOR | Overstatement | "Read provision by provision, Turkish law is a faithful transposition" sits uneasily with six divergences, including one at the centre of authorisation | §7, first paragraph |
+| DA-6 | MINOR | Unsupported premise | The opening causal claim, that alignment is "sustained less by accession leverage than by the expectations of international research sponsors", and the date "stalled since 2018" have no source, yet they motivate the paper | §1, first paragraph |
 
 ### Alternative explanations the paper ignores
 
