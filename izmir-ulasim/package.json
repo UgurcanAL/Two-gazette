@@ -1,0 +1,6 @@
+{
+  "name": "izmir-ulasim-asistani",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "start": "node yerel-sunucu.js" }
+}
