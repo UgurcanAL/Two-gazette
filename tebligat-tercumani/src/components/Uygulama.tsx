@@ -3,7 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { ifadeyiGizle, maskele, type MaskeTuru } from "@/lib/maskele";
 import { EN_FAZLA_KARAKTER } from "@/lib/metin";
 import { ORNEKLER } from "@/lib/ornekler";
-import { Yanit } from "@/lib/sema";
+import type { Yanit } from "@/lib/sema";
+import { sunucuyaSor } from "./sunucuyaSor";
 import { pdfMetni } from "./pdf";
 import { Sonuclar } from "./Sonuclar";
 
@@ -24,7 +25,20 @@ function sayimMetni(sayilar: Record<MaskeTuru, number>): string {
   return p.length ? `Gizlenenler: ${p.join(", ")}.` : "Otomatik gizlenecek bir numara veya e-posta bulunmadı.";
 }
 
-export function Uygulama({ demo }: { demo: boolean }) {
+/** Maskeli metni açıklatır. Hata mesajı kullanıcıya olduğu gibi gösterilir. */
+export type Cozumleyici = (maskeliMetin: string, iptal: AbortSignal) => Promise<Yanit>;
+export type Mod = "demo" | "canli" | "artifact";
+
+const ONAY_METNI: Record<Mod, string> = {
+  demo: "Metni kontrol ettim. Açıklanması için kullanılmasını onaylıyorum. (Demo modunda yapay zekâ servisine gönderilmez.)",
+  canli:
+    "Metni kontrol ettim. Yukarıda göründüğü hâliyle, açıklanması için yurt dışındaki Anthropic yapay zekâ servisine gönderilmesini onaylıyorum. Bu uygulama metni saklamaz; Anthropic, kullanılan modele ve yasal yükümlülüklerine göre bir süre saklayabilir.",
+  artifact:
+    "Metni kontrol ettim. Yukarıda göründüğü hâliyle, kendi Claude hesabım üzerinden yurt dışındaki Anthropic yapay zekâ servisine gönderilmesini onaylıyorum. Bu sayfa metni saklamaz; Anthropic, hesabımın koşullarına göre saklayabilir. (Değiştirilmemiş hazır örnekler gönderilmez.)",
+};
+
+export function Uygulama({ mod, cozumle = sunucuyaSor }: { mod: Mod; cozumle?: Cozumleyici }) {
+  const demo = mod === "demo";
   const [adim, setAdim] = useState<Adim>("giris");
   const [ham, setHam] = useState("");
   const [maskeli, setMaskeli] = useState("");
@@ -107,23 +121,14 @@ export function Uygulama({ demo }: { demo: boolean }) {
     const denetleyici = new AbortController();
     istek.current = denetleyici;
     try {
-      const r = await fetch("/api/acikla", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ metin: yeniden.metin, onay: true }),
-        signal: denetleyici.signal,
-      });
-      const govde = await r.json().catch(() => null);
-      if (!r.ok) throw new Error(govde?.hata ?? "Sunucu yanıt vermedi. Yeniden deneyin.");
-      const y = Yanit.safeParse(govde);
-      if (!y.success) throw new Error("Yanıt beklenen biçimde gelmedi. Yeniden deneyin.");
+      const y = await cozumle(yeniden.metin, denetleyici.signal);
       setMaskeli(yeniden.metin);
-      setYanit(y.data);
+      setYanit(y);
       setHam(""); // Maskesiz metin artık gerekmiyor; bellekte tutma.
       setAdim("sonuc");
     } catch (h) {
       if (denetleyici.signal.aborted) return;
-      setHata(h instanceof TypeError ? "Bağlantı kurulamadı. İnternetinizi kontrol edin." : (h as Error).message);
+      setHata(h instanceof Error ? h.message : "Beklenmeyen bir hata oluştu.");
     } finally {
       setMesgul("");
     }
@@ -166,6 +171,13 @@ export function Uygulama({ demo }: { demo: boolean }) {
             <p className="kutu mt-4 bg-isaret">
               <strong>Demo:</strong> Yapay zekâ bağlı değil. Yalnızca aşağıdaki kurgusal örnekler
               açıklanabilir; kendi yazınız açıklanmaz.
+            </p>
+          )}
+
+          {mod === "artifact" && (
+            <p className="kutu mt-4 bg-mor-acik">
+              Hazır örnekler önceden yazılmış <strong>Demo</strong> sonuçlarını gösterir. Kendi yazınız
+              ise Claude hesabınızla açıklanır ve kullanım hakkınızdan düşer.
             </p>
           )}
 
@@ -249,9 +261,7 @@ export function Uygulama({ demo }: { demo: boolean }) {
               disabled={mesgul !== ""} onChange={(e) => setOnay(e.target.checked)}
             />
             <span>
-              {demo
-                ? "Metni kontrol ettim. Bu uygulamanın sunucusuna gönderilmesini onaylıyorum. (Demo modunda yapay zekâ servisine gönderilmez.)"
-                : "Metni kontrol ettim. Yukarıda göründüğü hâliyle, açıklanması için yurt dışındaki Anthropic yapay zekâ servisine gönderilmesini onaylıyorum. Bu uygulama metni saklamaz; Anthropic, kullanılan modele ve yasal yükümlülüklerine göre bir süre saklayabilir."}
+              {ONAY_METNI[mod]}
             </span>
           </label>
 

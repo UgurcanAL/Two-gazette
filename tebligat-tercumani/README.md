@@ -35,6 +35,16 @@ cp .env.example .env   # ANTHROPIC_API_KEY değerini doldurun, sunucuyu yeniden 
 
 Örnek belgeler `src/lib/ornekler.ts` içindedir. PDF yüklemeyi denemek için aynı belgeler `public/ornekler/` klasöründe hazırdır.
 
+## Artifact sürümü (bilgisayar ve sunucu gerekmez)
+
+`npm run build:artifact`, uygulamayı tek dosyaya (`artifact/dist/index.html`) paketler. Bu dosya claude.ai'de artifact olarak yayımlanır ve `sample` yetkisi ister. Farkları:
+
+- Sunucu ve API anahtarı yoktur. Kendi metniniz, sayfayı açan kişinin Claude hesabıyla açıklanır ve onun kullanım hakkından düşer.
+- Hazır örnekler demo sonuçlarını kullanır, Claude'a gönderilmez.
+- Maskeleme, dayanak denetimi ve tarih hesabı aynı koddur, ancak hepsi tarayıcıda çalışır.
+- Çıktı biçimini API zorlamaz; istemde şema verilir, yanıt Zod ile doğrulanır, uymayan yanıt reddedilir.
+- Saklama koşulları API'nin değil, kişinin Claude hesabının koşullarıdır.
+
 ## Mimari
 
 ```
@@ -53,8 +63,10 @@ son tarihi hesapla ← tebliğ tarihi (cihazda kalır) ←─ doğrulanmış son
 | `src/lib/sayi.ts` | "otuz (30) gün", "yedi iş günü" gibi Türkçe süreleri okuma |
 | `src/lib/tarih.ts` | Son tarih hesabı |
 | `src/lib/sema.ts` | Model çıktısı, istek ve sonuç şemaları (Zod) |
-| `src/lib/claude.ts` | Sistem istemi ve Anthropic çağrısı (yalnızca sunucu) |
+| `src/lib/claude.ts` | Anthropic çağrısı (yalnızca sunucu) |
 | `src/lib/demo.ts` | Elle yazılmış demo sonuçları; canlı çıktıyla aynı denetimden geçer |
+| `src/lib/istem.ts` | Sistem istemi |
+| `artifact/` | Artifact sürümünün girişi ve paketlemesi |
 | `src/components/` | Arayüz, PDF okuma, sesli okuma |
 
 ### Dayanak denetimi
