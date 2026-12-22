@@ -47,6 +47,11 @@ export function yerAra(dizin, metin, n = 6) {
   for (const [p, y] of s) { const k = y.ad + y.alt + y.lat.toFixed(2) + y.lon.toFixed(2); if (!gor.has(k)) { gor.add(k); cik.push({ ...y, puan: p }); if (cik.length >= n) break; } }
   return cik;
 }
+/** Tam ad bulunamazsa baştaki sözcükleri atarak arar ("İzmir Adnan Menderes Havalimanı" gibi). */
+export function yerBul(dizin, metin) {
+  for (let w = metin.trim().split(/\s+/); w.length; w = w.slice(1)) { const v = yerAra(dizin, w.join(' ')); if (v.length) return v; }
+  return [];
+}
 const BURASI = /^(bura|buradan|burasi|konumum|konumumdan|bulundugum yer|bulundugum yerden|su an oldugum yer)$/;
 export const burasiMi = s => BURASI.test(sade(s || ''));
 function ekSoy(dizin, ham) {   // "Konak'a", "Bornovaya", "Kampüse" -> en iyi eşleşen yalın hâl
@@ -59,7 +64,7 @@ function ekSoy(dizin, ham) {   // "Konak'a", "Bornovaya", "Kampüse" -> en iyi e
 }
 const GUN = { pazar: 0, pazartesi: 1, sali: 2, carsamba: 3, persembe: 4, cuma: 5, cumartesi: 6 };
 export function kuralIleAnla(dizin, soru) {
-  const n = sade(soru), r = { nereden: '', nereye: '', saat: '', gun: '', erisilebilir: /engelli|tekerlekli|erisilebilir|bebek araba|az yuru|yuruyemi|yasli/.test(n) };
+  const n = sade(soru), r = { nereden: '', nereye: '', saat: '', gun: '', varisa_gore: /\bkadar\b|varmam|varmali|yetis|orada olma/.test(n), erisilebilir: /engelli|tekerlekli|erisilebilir|bebek araba|az yuru|yuruyemi|yasli/.test(n) };
   let m = soru.match(/(?:saat\s*)?(\d{1,2})[:.](\d{2})/i) || soru.match(/(?:saat|sabah|akşam|öğlen|gece)\s+(?:saat\s*)?(\d{1,2})(?!\d)/i);
   if (m && +m[1] < 24 && +(m[2] || 0) < 60) { let h = +m[1]; if (/akşam|öğleden sonra/i.test(soru) && h < 12) h += 12; r.saat = String(h).padStart(2, '0') + ':' + (m[2] || '00'); }
   if (/\byarin\b/.test(n)) r.gun = 'yarın'; else for (const g in GUN) if (new RegExp('\\b' + g + '\\b(?! yeri)').test(n)) r.gun = g;
@@ -74,7 +79,7 @@ export function kuralIleAnla(dizin, soru) {
       if (burasiMi([...k.slice(0, i + 1)].join(' '))) on = 'konumum';
       else { const p = yerAra(dizin, tam, 1)[0], q = yerAra(dizin, on, 1)[0]; if (p && (!q || p.puan >= q.puan)) on = tam; }
       // "Tekerlekli sandalyeyle Buca" gibi: tamamı bulunamazsa baştaki sözcükleri at
-      if (!burasiMi(on)) for (let w = on.split(' '); w.length; w.shift()) if (yerAra(dizin, w.join(' '), 1).length) { on = w.join(' '); break; }
+      if (!burasiMi(on)) for (let w = on.split(' '); w.length; w = w.slice(1)) if (yerAra(dizin, w.join(' '), 1).length) { on = w.join(' '); break; }
       r.nereden = on; r.nereye = ekSoy(dizin, k.slice(i + 1).join(' ')); return r;
     }
   }

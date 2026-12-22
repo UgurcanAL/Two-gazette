@@ -1,5 +1,5 @@
-import { agKur, rotaBul } from './rota.js';
-import { yerDizini, yerAra, kuralIleAnla, burasiMi, gunFarki } from './yer.js';
+import { agKur, rotaBul, varisaGore } from './rota.js';
+import { yerDizini, yerBul, kuralIleAnla, burasiMi, gunFarki } from './yer.js';
 import { sa, ozet, sablon, sayilarUygun } from './metin.js';
 const $ = s => document.querySelector(s), RENK = { otobus: '#b3261e', metro: '#0038ef', tramvay: '#26702a', izban: '#6b35a8' };
 const el = (t, o = {}, ...c) => { const e = Object.assign(document.createElement(t), o); e.append(...c.filter(x => x != null)); return e; };
@@ -20,7 +20,7 @@ function simdi() {   // Cihaz nerede olursa olsun İzmir saati
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Istanbul', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(x => [x.type, x.value]));
   return { dk: +p.hour * 60 + +p.minute, gun: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), tarih: `${p.year}-${p.month}-${p.day}` };
 }
-async function yz(govde, ms = 9000) {
+async function yz(govde, ms = 10000) {
   try { const r = await fetch('api/asistan', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(govde), signal: AbortSignal.timeout(ms) }); return r.ok ? await r.json() : null; } catch { return null; }
 }
 const konum = () => new Promise((ok, ret) => navigator.geolocation ? navigator.geolocation.getCurrentPosition(p => ok({ ad: 'Bulunduğunuz yer', lat: p.coords.latitude, lon: p.coords.longitude }), ret, { timeout: 10000, enableHighAccuracy: true }) : ret());
@@ -40,11 +40,11 @@ async function sor(soru) {
       try { nereden = await konum(); } catch { return durum(`Konumunuza ulaşamadım. Nereden çıkacağınızı da yazın: "Bornova'dan ${a.nereye}..."`, true); }
       if (no !== istek) return;
       if (!N.yakin(nereden.lat, nereden.lon, 2500).length) return durum('Bulunduğunuz yerin yakınında İzmir toplu taşıma durağı yok. Çıkış yerini yazarak sorun.', true);
-    } else { adayA = yerAra(Y, a.nereden); if (!adayA.length) return durum(`"${a.nereden}" adında bir yer bulamadım. Yakındaki bir mahalle, durak ya da istasyon adını deneyin.`, true); nereden = adayA[0]; }
-    const adayB = yerAra(Y, a.nereye); if (!adayB.length) return durum(`"${a.nereye}" adında bir yer bulamadım. Yakındaki bir mahalle, durak ya da istasyon adını deneyin.`, true);
+    } else { adayA = yerBul(Y, a.nereden); if (!adayA.length) return durum(`"${a.nereden}" adında bir yer bulamadım. Yakındaki bir mahalle, durak ya da istasyon adını deneyin.`, true); nereden = adayA[0]; }
+    const adayB = yerBul(Y, a.nereye); if (!adayB.length) return durum(`"${a.nereye}" adında bir yer bulamadım. Yakındaki bir mahalle, durak ya da istasyon adını deneyin.`, true);
     const s = simdi(), fark = gunFarki(a.gun, s.gun), m = /^(\d{1,2}):(\d{2})$/.exec(a.saat || '');
     let t0 = m ? +m[1] * 60 + +m[2] : fark ? 480 : s.dk, ek = fark; if (m && !fark && t0 < s.dk - 5) ek = 1;
-    durumR = { nereden, nereye: adayB[0], t0, gun: (s.gun + ek) % 7, ek, simdi: s, elle: !!m || fark > 0 };
+    durumR = { nereden, nereye: adayB[0], t0, gun: (s.gun + ek) % 7, ek, simdi: s, elle: !!m || fark > 0, varisa: !!m && !!a.varisa_gore };
     yerSec(adayA, adayB); await hesapla();
   } catch (e) { console.error(e); if (no === istek) durum('Bir sorun oluştu. Lütfen yeniden deneyin.', true); }
   finally { if (no === istek) $('#sor').disabled = false; }
@@ -59,9 +59,10 @@ function yerSec(A, B) {
 function temizle() { clearInterval(canliZaman); rotaK.clearLayers(); canliK.clearLayers(); $('#secenekler').replaceChildren(); $('#cevap').hidden = true; }
 async function hesapla() {
   const no = istek, d = durumR, az = $('#az').checked; temizle(); durum('');
-  const { secenekler, yuruyerek } = rotaBul(N, d.nereden, d.nereye, d.t0, d.gun, { azYuru: az });
+  let { secenekler, yuruyerek } = d.varisa ? varisaGore(N, d.nereden, d.nereye, d.t0, d.gun, d.ek ? 0 : d.simdi.dk, { azYuru: az }) : rotaBul(N, d.nereden, d.nereye, d.t0, d.gun, { azYuru: az });
+  let gec = false; if (d.varisa && !secenekler.length) { secenekler = rotaBul(N, d.nereden, d.nereye, d.ek ? 0 : d.simdi.dk, d.gun, { azYuru: az }).secenekler; gec = secenekler.length > 0; }
   const gunAd = d.ek === 0 ? '' : d.ek === 1 ? 'yarın ' : ['pazar', 'pazartesi', 'salı', 'çarşamba', 'perşembe', 'cuma', 'cumartesi'][d.gun] + ' ';
-  if (d.elle) durum(`${gunAd}${sa(d.t0)} sonrası için hesaplandı.`.replace(/^./, c => c.toLocaleUpperCase('tr')));
+  if (d.elle) durum((gec ? `${gunAd}${sa(d.t0)} saatine yetişen sefer bulamadım, en erken varanları gösteriyorum.` : d.varisa ? `${gunAd}en geç ${sa(d.t0)} varış için hesaplandı.` : `${gunAd}${sa(d.t0)} sonrası için hesaplandı.`).replace(/^./, c => c.toLocaleUpperCase('tr')));
   if (yuruyerek) durum(`${$('#durum').textContent} Yürüyerek yaklaşık ${yuruyerek.dk} dakika.`.trim());
   if (!secenekler.length) { if (!yuruyerek) durum('Bu iki yer arasında uygun sefer bulamadım. Başka bir saat ya da yakın bir durak deneyin.', true); return; }
   secenekler.forEach((r, i) => $('#secenekler').append(kart(r, i, d, secenekler)));

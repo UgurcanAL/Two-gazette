@@ -125,3 +125,13 @@ export function rotaBul(N, nereden, nereye, t0, gun, { azYuru = false } = {}) {
   const enKisa = Math.min(...s.map(r => r.varis));
   return { secenekler: s.filter((r, i) => i === 0 || r.varis - enKisa <= 45 && !kotu(r)).slice(0, 3), yuruyerek };
 }
+
+/** En geç `son` dakikasında varan rotalar: kalkışı adım adım öne çekerek mümkün olan en geç çıkışı bulur. */
+export function varisaGore(N, nereden, nereye, son, gun, enErken = 0, secim = {}) {
+  let yuruyerek = null;
+  for (let t = son - 10; t >= Math.max(enErken, son - 300); t -= 10) {
+    const r = rotaBul(N, nereden, nereye, t, gun, secim); yuruyerek = r.yuruyerek;
+    const s = r.secenekler.filter(x => x.varis <= son); if (s.length) return { secenekler: s, yuruyerek };
+  }
+  return { secenekler: [], yuruyerek };
+}

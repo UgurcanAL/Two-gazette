@@ -6,8 +6,8 @@ test('anahtar yoksa 503, varsa istek doğru kurulur', async () => {
   delete process.env.GEMINI_API_KEY; assert.equal((await cagir({ is: 'anla', soru: 'x' })).k, 503);
   process.env.GEMINI_API_KEY = 'deneme'; const f = globalThis.fetch; let g;
   try {
-    globalThis.fetch = async (u, o) => { g = { u, o }; return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"nereye":"Konak"}' }] } }] })); };
-    const r = await cagir({ is: 'anla', soru: "Konak'a" }); assert.equal(r.o.nereye, 'Konak'); assert.equal(g.o.headers['x-goog-api-key'], 'deneme'); assert.ok(!g.u.includes('deneme'));
+    globalThis.fetch = async (u, o) => { g = { u, o }; return new Response(JSON.stringify({ choices: [{ message: { content: '{"nereye":"Konak"}' } }] })); };
+    const r = await cagir({ is: 'anla', soru: "Konak'a" }); assert.equal(r.o.nereye, 'Konak'); assert.equal(g.o.headers.Authorization, 'Bearer deneme'); assert.ok(!g.u.includes('deneme'));
     assert.equal((await cagir({ is: 'anla', soru: 'a'.repeat(301) })).k, 400); assert.equal((await cagir({}, 'GET')).k, 405);
     globalThis.fetch = async () => new Response('', { status: 429 }); assert.equal((await cagir({ is: 'anla', soru: 'x' })).k, 502);
   } finally { globalThis.fetch = f; delete process.env.GEMINI_API_KEY; }
