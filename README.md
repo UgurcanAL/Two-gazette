@@ -14,6 +14,7 @@ Uğurcan Al's research on how Türkiye's law on laboratory animals compares with
 | Folder | What it is |
 |---|---|
 | `docs/cop31/` | Application text for DEÜ's COP31 "Yeşil Nesil Öncüleri" ideathon. |
+| `tebligat-tercumani/` | Course project: a Turkish web app prototype that explains official letters in plain Turkish. |
 | `reports/`, `research_notes/` | Research on journals that publish free of charge. |
 
 ## Rebuilding the v.2 Word files

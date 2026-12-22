@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --color-murekkep: #1d1420;
+  --color-mor: #571a55;
+  --color-mor-acik: #f5eef5;
+  --color-cizgi: #857087;
+  --color-isaret: #ffe45c;
+  --color-hata: #8f1414;
+}
+
+/* Büyük yazı: bütün rem ölçüleri 20 px üzerinden hesaplanır, tarayıcı ayarını da izler. */
+html {
+  font-size: 125%;
+  scroll-padding-top: 1rem;
+}
+
+body {
+  background: #fff;
+  color: var(--color-murekkep);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+:focus-visible {
+  outline: 4px solid var(--color-murekkep);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 10px var(--color-isaret);
+}
+
+h1:focus-visible,
+h2:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+@layer components {
+  .dugme {
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg border-2 border-mor px-5 py-2 font-bold text-mor hover:bg-mor-acik disabled:cursor-not-allowed disabled:border-cizgi disabled:bg-white disabled:text-[#5f5161];
+  }
+  .dugme-ana {
+    @apply bg-mor text-white hover:bg-murekkep;
+  }
+  .alan {
+    @apply w-full rounded-lg border-2 border-cizgi bg-white p-3;
+  }
+  .kutu {
+    @apply rounded-lg border-2 border-cizgi p-4;
+  }
+}
+
+mark {
+  background: var(--color-isaret);
+  color: var(--color-murekkep);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0.1em 0.25em;
+}
+
+@media print {
+  .yazdirma { display: none !important; }
+}
