@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3 Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-belge: "Source Serif 4 Variable", Georgia, serif;
+  --color-zemin: #eff3f2;
+  --color-kagit: #ffffff;
+  --color-murekkep: #14211f;
+  --color-soluk: #50605c;
+  --color-cizgi: #cfd8d5;
+  --color-ana: #0b5a55;
+  --color-ana-koyu: #07413d;
+  --color-isaret: #ffe382;
+  --color-hata: #a3261d;
+  --color-hata-zemin: #fcecea;
+  --color-uyari: #7a4b00;
+  --color-uyari-zemin: #fff3d6;
+  --color-tamam: #1c6636;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-padding-top: 1rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { @apply bg-zemin font-sans text-murekkep text-[1.0625rem] leading-relaxed; }
+  h1, h2, h3 { @apply font-bold leading-tight text-balance; }
+  :focus-visible { outline: 3px solid var(--color-ana); outline-offset: 2px; }
+  summary { cursor: pointer; }
+}
+
+@layer components {
+  .alan { @apply block w-full min-w-0 rounded-md border border-[#7d8d89] bg-kagit px-3 py-2.5 text-base text-murekkep; }
+  .etiket { @apply mb-1 block text-sm font-semibold; }
+  .dugme { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-md bg-ana px-5 py-2 font-semibold text-white hover:bg-ana-koyu disabled:cursor-wait disabled:opacity-60; }
+  .dugme-ikincil { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-md border border-ana bg-kagit px-4 py-2 font-semibold text-ana hover:bg-zemin disabled:cursor-wait disabled:opacity-60; }
+  .baglanti { @apply font-semibold text-ana underline decoration-1 underline-offset-3 hover:decoration-2; }
+  .kutu { @apply rounded-lg border border-cizgi bg-kagit p-4 sm:p-6; }
+  .isaret { @apply bg-isaret box-decoration-clone px-0.5 text-murekkep; }
+  .isaret:target { outline: 3px solid var(--color-ana); outline-offset: 2px; }
+}
