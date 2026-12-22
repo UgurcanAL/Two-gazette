@@ -14,6 +14,7 @@ Uğurcan Al's research on how Türkiye's law on laboratory animals compares with
 | Folder | What it is |
 |---|---|
 | `docs/cop31/` | Application text for DEÜ's COP31 "Yeşil Nesil Öncüleri" ideathon. |
+| `meclis-radari/` | "Meclis Radarı": course project, a Turkish web app prototype that explains (fictional) municipal council decisions in plain language. See its own README. |
 | `reports/`, `research_notes/` | Research on journals that publish free of charge. |
 
 ## Rebuilding the v.2 Word files
